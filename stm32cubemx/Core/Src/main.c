@@ -57,6 +57,17 @@ static void MPU_Config(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+// Renamed to cubemx_main() to avoid clashing with the µOS++ specific
+// main(); called explicitly from
+// micro_os_plus_startup_initialise_hardware_hook() (src/hooks.cpp),
+// which expects it to return, not loop forever.
+//
+// Warning: the final `while (1)` loop below must stay commented out
+// (with the `return 0;` in its place), otherwise this function never
+// returns.
+#define main cubemx_main
+int cubemx_main (void);
+
 /* USER CODE END 0 */
 
 /**
@@ -98,13 +109,13 @@ int main(void)
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  while (1)
-  {
+  // while (1)
+  // {
 
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-  }
+  // }
   /* USER CODE END 3 */
 }
 
