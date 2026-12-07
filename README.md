@@ -1,6 +1,6 @@
-[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/device-stm32h533ret6-cubemx)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/device-stm32h533ret6-cubemx)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx/tags/)
-[![license](https://img.shields.io/github/license/micro-os-plus/device-stm32h533ret6-cubemx)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx/blob/xpack/LICENSE)
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/device-stm32h533ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/device-stm32h533ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/tags/)
+[![license](https://img.shields.io/github/license/micro-os-plus/device-stm32h533ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/blob/xpack/LICENSE)
 
 # A source code library with CubeMX code for STM32H533RET6 (an xpm/npm package)
 
@@ -8,7 +8,7 @@ This project provides the source code for the STM32H533RET6 devices,
 generated with CubeMX.
 
 The open-source project is hosted on GitHub as
-[micro-os-plus/device-stm32h533ret6-cubemx](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx).
+[micro-os-plus/device-stm32h533ret6-cubemx-xpack](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack).
 
 ## Maintainer info
 
@@ -61,7 +61,7 @@ This source code library can be installed as a sub-folder below `xpacks` with:
 cd my-project
 xpm init # Add a package.json if not already present
 
-xpm install github:micro-os-plus/device-stm32h533ret6-cubemx#v0.1.0 --save-dev --copy
+xpm install github:micro-os-plus/device-stm32h533ret6-cubemx-xpack#v0.1.0 --save-dev --copy
 
 ls -l xpacks/@micro-os-plus/device-stm32h533ret6-cubemx
 ```
@@ -91,7 +91,7 @@ cd my-project
 git init # Unless already a Git project
 mkdir -p xpacks
 
-git submodule add https://github.com/micro-os-plus/device-stm32h533ret6-cubemx.git \
+git submodule add https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack.git \
   xpacks/@micro-os-plus/device-stm32h533ret6-cubemx
 ```
 
@@ -140,12 +140,12 @@ For other build systems, consider the following details:
 
 #### CMake
 
-To integrate the **device-stm32f411ret6-cubemx** source library
+To integrate the **device-stm32h533ret6-cubemx** source library
 into a CMake application,
 add the project folder to the build:
 
 ```cmake
-add_subdirectory("xpacks/@micro-os-plus/device-stm32f411ret6-cubemx")
+add_subdirectory("xpacks/@micro-os-plus/device-stm32h533ret6-cubemx")
 ```
 
 The result is several libraries that can be added as an application
