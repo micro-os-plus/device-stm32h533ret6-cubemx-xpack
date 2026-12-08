@@ -6,8 +6,21 @@ Please check
 [GitHub](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/issues)
 and close existing issues and pull requests.
 
+## 2026-12-08
+
+- c3bbe51 package.json: remove git-pull-helper
+- 629d2c3 fix the documentation errors
+
 ## 2026-12-07
 
+- f4f9be4 README.md: update the status and the build info
+- cecd82d add the project rules, remove the xcdl files
+- 33e79a9 xcdl-export.mjs: re-generate top commons
+- 6243e6d package.json: re-generate top commons
+- 9e351f2 document the generated files
+- 1616cd7 package.json: remove the prettier action
+- 3a48d41 re-generate top commons
+- c31cc67 add CHANGELOG.md
 - c561a8a README-MAINTAINER.md: create the clone folder
 - 9e6680b CMakeLists.txt: explain the stm32*_it.c exclusion
 - 5bfa6d6 say the hook is defined in the application
