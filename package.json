@@ -1,6 +1,6 @@
 {
   "name": "@micro-os-plus/device-stm32h533ret6-cubemx",
-  "version": "1.0.1-pre",
+  "version": "1.0.1",
   "description": "A source code library with CubeMX code for STM32H533RET6",
   "keywords": [
     "xpack",
