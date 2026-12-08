@@ -21,10 +21,10 @@ skill only; it takes precedence over this file.
 ## Tests
 
 The project has no tests of its own. It is exercised by the
-`nucleo-h533re-cubemx` and `nucleo-h533re-cubemx-startup` platforms of
-the µTest++ tests (`micro-test-plus-xpack`, `tests/platforms/`), and by
-the `nucleo-h533re` platform of the µOS++ RTOS tests
-(`micro-os-plus-iii-rtos-xpack`, `tests/platforms/`).
+`nucleo-h533re-cubemx` and `nucleo-h533re-cubemx-startup` platforms of the
+µTest++ tests (`micro-test-plus-xpack`, `tests/platforms/`). The µOS++ RTOS
+tests (`micro-os-plus-iii-rtos-xpack`) do not have a `nucleo-h533re` platform
+yet.
 
 ## Probes
 
