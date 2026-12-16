@@ -6,8 +6,30 @@ Please check
 [GitHub](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/issues)
 and close existing issues and pull requests.
 
+## 2026-12-16
+
+- 1d86fdf prepare the next release
+- dd29aba regenerate top commons
+- 803c716 cmake template: put message() on its own line
+- a02d000 regenerate top commons
+- 681ab30 .claude: note that reviews make no sense
+
+## 2026-12-11
+
+- ffd5865 README-MAINTAINER.md: use npm pack --dry-run
+- 010e1ea package.json: add the formatter actions
+- 8d14d64 CMakeLists.txt: keep the HAL macros out of cmsis
+
+## 2026-12-09
+
+- aa7d3cc add the rules to not review the generated code
+- ca1597d re-generate top commons
+
 ## 2026-12-08
 
+- 74c3019 package.json: update the scripts and actions
+- 96c6a39 1.0.1
+- df902c4 prepare v1.0.1
 - c3bbe51 package.json: remove git-pull-helper
 - 629d2c3 fix the documentation errors
 
